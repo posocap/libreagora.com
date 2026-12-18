@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "libreagora-com",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS"
+  },
+  // Both domains MUST stay listed: a deploy reconciles the Worker's custom
+  // domains to exactly this list.
+  "routes": [
+    { "pattern": "libreagora.com", "custom_domain": true },
+    { "pattern": "www.libreagora.com", "custom_domain": true }
+  ]
+}

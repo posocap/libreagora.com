@@ -180,7 +180,7 @@ if(!name||!email||!msg){s.textContent='Please complete your name, email and mess
 if(f._honey.value){return;}
 b.disabled=true;b.textContent='Sending…';s.textContent='';
 try{
-var r=await fetch('https://formsubmit.co/ajax/hello@libreagora.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:name,email:email,message:msg,_subject:'Libre Agora correspondence from '+name,_template:'table',_captcha:'false'})});
+var r=await fetch('https://formsubmit.co/ajax/df2bf8c21d4898510b8d9179c8431e15',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:name,email:email,message:msg,_subject:'Libre Agora correspondence from '+name,_template:'table',_captcha:'false'})});
 var d=await r.json().catch(function(){return{};});
 if(r.ok&&(d.success===true||d.success==='true')){f.reset();s.textContent='Thank you. Your correspondence has been received; we reply within one business day.';}
 else{throw new Error('send failed');}
